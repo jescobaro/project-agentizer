@@ -1,0 +1,22 @@
+{
+  "name": "project-agentizer",
+  "version": "1.0.0",
+  "description": "OpenCode agents that draft a project's AGENTS.md and DESIGN.md and design project-specific agents.",
+  "license": "MIT",
+  "author": "Andres Escobar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jescobaro/project-agentizer.git"
+  },
+  "keywords": ["opencode", "agents", "agents-md", "design-md", "coding-agents"],
+  "bin": {
+    "project-agentizer": "bin/install.js"
+  },
+  "files": ["bin", "agents"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
